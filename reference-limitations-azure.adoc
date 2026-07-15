@@ -18,6 +18,7 @@ Microsoft Azure의 Cloud Volumes ONTAP에는 다음과 같은 알려진 제한 �
 
 
 
+[[limitations-with-using-azure-vm-extensions]]
 == Azure VM 확장 사용 시 제한 사항
 
 Cloud Volumes ONTAP NetApp 콘솔의 관리 작업에 영향을 미치기 때문에 Azure 가상 머신(VM) 확장을 지원하지 않습니다.  배포하는 동안 콘솔은 VM에 확장 프로그램을 설치하는 것을 방지합니다. 기존 Cloud Volumes ONTAP VM에 확장 기능이 이미 설치되어 있는 경우 Microsoft Azure 지원팀에 문의하여 제거하세요. 지침은 지식 기반(KB) 문서를 참조하세요. https://kb.netapp.com/Cloud/Cloud_Volumes_ONTAP/Can_Azure_VM_Management_Extensions_be_installed_into_Cloud_Volume_ONTAP["Azure VM 관리 확장을 Cloud Volume ONTAP 에 설치할 수 있나요?"^]
@@ -26,6 +27,7 @@ Cloud Volumes ONTAP NetApp 콘솔의 관리 작업에 영향을 미치기 때문
 
 
 
+[[premium-ssd-v2-disks-limitations-for-ha-configurations]]
 == HA 구성에 대한 프리미엄 SSD v2 디스크 제한 사항
 
 프리미엄 SSD v2 관리 디스크에는 Azure의 고가용성(HA) 배포에 대한 다음과 같은 제한 사항이 있습니다.
@@ -46,6 +48,7 @@ Cloud Volumes ONTAP HA 구성에서 Premium SSD v2 Managed Disks를 사용하려
 
 
 
+[[limitations-with-ha-deployments-in-single-availability-zones]]
 == 단일 가용 영역에서 HA 구축의 제한 사항
 
 Cloud Volumes ONTAP 9.15.1부터 Azure의 단일 가용성 영역(AZ)에 HA 모드로 가상 머신(VM) 인스턴스를 배포할 수 있습니다. 이 기능을 지원하는 기준에 대한 정보는 다음을 참조하세요. https://docs.netapp.com/us-en/cloud-volumes-ontap-9151-relnotes/reference-new.html#deploy-ha-pairs-in-single-availability-zones-in-azure["Azure에서 단일 가용 영역에 HA 쌍을 구축합니다"^] .
@@ -54,6 +57,7 @@ Cloud Volumes ONTAP 버전이 9.15.1 이전 버전이거나 이러한 조건이 
 
 
 
+[[flash-cache-limitations]]
 == Flash Cache 제한
 
 Cloud Volumes ONTAP은 일부 VM 유형에서 로컬 NVMe 스토리지를 _ Flash Cache _ 로 사용합니다. 이 제한 사항에 유의하십시오.
@@ -63,6 +67,7 @@ Cloud Volumes ONTAP은 일부 VM 유형에서 로컬 NVMe 스토리지를 _ Flas
 
 
 
+[[limitations-with-ha-deployments]]
 == HA 배포의 제한 사항
 
 일부 지역에서는 HA 쌍이 지원되지 않습니다.

@@ -18,6 +18,7 @@ Google Cloud에서는 여러 Cloud Volumes ONTAP 구성이 지원됩니다.
 
 
 
+[[supported-configurations-by-license]]
 == 라이센스에 의해 지원되는 구성
 
 Cloud Volumes ONTAP는 Google Cloud에서 단일 노드 시스템과 내결함성 및 중단 없는 운영을 위한 고가용성(HA) 노드 쌍으로 제공됩니다.
@@ -28,6 +29,7 @@ Cloud Volumes ONTAP는 클라우드 공급자의 예약된 VM 인스턴스 또�
 
 
 
+[[single-node-systems]]
 === 단일 노드 시스템
 
 [role="tabbed-block"]
@@ -95,7 +97,7 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 
 . 향상된 쓰기 성능은 균형 있는 영구 디스크와 성능(SSD) 영구 디스크를 사용할 때 활성화됩니다.
 . ^4^ 2025년 8월 11일부터 Cloud Volumes ONTAP Optimized 라이선스는 더 이상 사용되지 않으며 Google Cloud 마켓플레이스에서 PAYGO(Pay-as-you-go) 구독을 구매하거나 갱신할 수 없습니다.  자세한 내용은 다음을 참조하세요. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP의 새로운 기능"^] .
-. ^5^ 차세대 C3 제품군 VM은 Cloud Volumes ONTAP 9.18.1 이상 버전에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud Console에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
+. ^5^ 차세대 C3 제품군 VM은  https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html#improved-cloud-volumes-ontap-support-with-google-cloud-c3-vms["Cloud Volumes ONTAP 9.18.1 이상 버전"^]에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud Console에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
 
 
 --
@@ -160,7 +162,7 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서 더 이상 지원되지 않습니다. 이 기계 유형에서 실행 중인 기존 시스템이 있는 경우 계속 사용할 수 있지만 n2-standard-4 기계 유형으로 전환하는 것이 좋습니다.
 
 . 향상된 쓰기 성능은 균형 있는 영구 디스크와 성능(SSD) 영구 디스크를 사용할 때 활성화됩니다.
-. ^5^ 차세대 C3 제품군 VM은 Cloud Volumes ONTAP 9.18.1 이상 버전에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud Console에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
+. ^5^ 차세대 C3 제품군 VM은  https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html#improved-cloud-volumes-ontap-support-with-google-cloud-c3-vms["Cloud Volumes ONTAP 9.18.1 이상 버전"^]에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud Console에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
 
 
 콘솔은 Standard 및 BYOL에 대해 지원되는 추가 머신 유형인 n1-highmem-4를 보여줍니다. 하지만 이 머신 유형은 프로덕션 환경에는 적합하지 않습니다. 특정 연구실 환경에서만 사용할 수 있도록 만들었습니다.
@@ -175,6 +177,7 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 
 
 
+[[high-availability-ha-pairs]]
 === 고가용성(HA) 쌍
 
 [role="tabbed-block"]
@@ -192,6 +195,15 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 
 
 | 지원되는 시스템 유형 ^1^  a| 
+* c3-standard-8 ^5^
+* c3-standard-22, c3-standard-22-lssd ^5^
+* c3-standard-44, c3-standard-44-lssd ^5^
+* c3-standard-88, c3-standard-88-lssd ^5^
+* N1 - 표준 - 32 - 3
+* N2-표준-16
+* N2-표준-32
+* N2-표준-48
+* N2-표준-64
 * N1 - 표준 - 8(1)
 * N1 - 표준 - 32 - 1
 * N2-표준-4
@@ -206,6 +218,10 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 * N2 - 표준 - 8
 
  a| 
+* c3-standard-8 ^5^
+* c3-standard-22, c3-standard-22-lssd ^5^
+* c3-standard-44, c3-standard-44-lssd ^5^
+* c3-standard-88, c3-standard-88-lssd ^5^
 * N1 - 표준 - 8(1)
 * N1 - 표준 - 32 - 1
 * N2-표준-4
@@ -218,7 +234,7 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 
 
 
-| 지원되는 디스크 유형 ^2^ 3+| 균형 잡힌 영구 디스크 3, 성능(SSD) 영구 디스크 및 표준(HDD) 영구 디스크. 
+| 지원되는 디스크 유형 ^2^ 3+| 균형형 영구 디스크^3^, 성능(SSD) 영구 디스크^3^ 및 표준(HDD) 영구 디스크. C3 VM은 Hyperdisk 균형형 디스크만 지원합니다. 
 |===
 참고:
 
@@ -232,6 +248,7 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 
 . 향상된 쓰기 성능은 균형 있는 영구 디스크와 성능(SSD) 영구 디스크를 사용할 때 활성화됩니다.
 . ^4^ 2025년 8월 11일부터 Cloud Volumes ONTAP Optimized 라이선스는 더 이상 사용되지 않으며 Google Cloud 마켓플레이스에서 PAYGO(Pay-as-you-go) 구독을 구매하거나 갱신할 수 없습니다.  자세한 내용은 다음을 참조하세요. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP의 새로운 기능"^] .
+. ^5^ 차세대 C3 제품군 VM은  https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html#support-for-next-generation-google-cloud-vms-in-cloud-volumes-ontap-ha["단일 AZ HA 배포를 위한 Cloud Volumes ONTAP 9.19.1 이상"^]에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud Console에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
 
 
 --
@@ -249,10 +266,14 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 * N2-표준-4
 
  a| 
+* c3-standard-8 ^5^
+* c3-standard-22, c3-standard-22-lssd ^5^
 * N1 - 표준 - 8 - 3
 * N2 - 표준 - 8
 
  a| 
+* c3-standard-44, c3-standard-44-lssd ^5^
+* c3-standard-88, c3-standard-88-lssd ^5^
 * N1 - 표준 - 32 - 3
 * N2-표준-16
 * N2-표준-32
@@ -260,6 +281,10 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 * N2-표준-64
 
  a| 
+* c3-standard-8 ^5^
+* c3-standard-22, c3-standard-22-lssd ^5^
+* c3-standard-44, c3-standard-44-lssd ^5^
+* c3-standard-88, c3-standard-88-lssd ^5^
 * N1 - 표준 - 8 - 3
 * N1 - 표준 - 32 - 3
 * N2-표준-4
@@ -272,7 +297,7 @@ link:reference-limits-gcp.html["Google Cloud의 디스크 제한에 대해 자�
 
 
 
-| 지원되는 디스크 유형입니다 4+| 균형 잡힌 영구 디스크^4^, 성능(SSD) 영구 디스크^4^, 표준(HDD) 영구 디스크. 
+| 지원되는 디스크 유형입니다 4+| 균형형 영구 디스크^4^, 성능(SSD) 영구 디스크^4^ 및 표준(HDD) 영구 디스크. C3 VM은 Hyperdisk 균형형 디스크만 지원합니다. 
 |===
 참고:
 
@@ -288,7 +313,7 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 . 향상된 쓰기 성능은 균형 있는 영구 디스크와 성능(SSD) 영구 디스크를 사용할 때 활성화됩니다.
 
 
-콘솔은 Standard 및 BYOL에 대해 지원되는 추가 머신 유형인 n1-highmem-4를 보여줍니다. 하지만 이 머신 유형은 프로덕션 환경에는 적합하지 않습니다. 특정 연구실 환경에서만 사용할 수 있도록 만들었습니다.
+콘솔에는 Standard 및 BYOL에 대해 지원되는 추가 머신 유형인 n1-highmem-4가 표시됩니다. 하지만 이 머신 유형은 프로덕션 환경에 적합하지 않습니다. 특정 랩 환경에서만 사용할 수 있도록 제공되었습니다. . ^5^ 차세대 C3 제품군 VM은  https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html#support-for-next-generation-google-cloud-vms-in-cloud-volumes-ontap-ha["단일 AZ HA 배포를 위한 Cloud Volumes ONTAP 9.19.1 이상"^]에 배포할 수 있습니다. c3-standard-44 및 c3-standard-88 머신과 해당 LSSD 변형은 Google Cloud 콘솔에서 기본적으로 Tier-1 대역폭을 지원합니다. LSSD 변형에 대한 자세한 내용은 link:reference-configs-gcp.html#flash-cache-support["Flash Cache 지원"]을 참조하십시오.
 
 --
 ====
@@ -300,6 +325,7 @@ CUSTOM-4-16384 시스템 유형은 새로운 Cloud Volumes ONTAP 시스템에서
 
 
 
+[[flash-cache-support]]
 == Flash Cache 지원
 
 Cloud Volumes ONTAP 9.13.0, _Flash Cache_, 빠른 쓰기 속도 및 8,896바이트의 더 높은 MTU(최대 전송 단위)부터 다음 HA 쌍 배포 인스턴스에 사용할 수 있습니다.
@@ -315,7 +341,7 @@ Cloud Volumes ONTAP 9.13.0, _Flash Cache_, 빠른 쓰기 속도 및 8,896바이�
 
 NOTE: _Flash Cache_, 높은 쓰기 모드 및 8,896의 MTU는 기능에 따라 달라지며 구성된 인스턴스 내에서 개별적으로 비활성화할 수 없습니다.
 
-단일 노드 배포에서 Cloud Volumes ONTAP 9.18.1부터 C3 VM의 로컬 SSD(LSSD) 변형을 선택하면 Flash Cache가 기본적으로 활성화됩니다. 대상 변형이 Flash Cache를 지원하더라도 Cloud Volumes ONTAP 배포에서 C3 LSSD VM 변형 간에 전환할 수 없습니다.
+C3 시리즈 VM의 로컬 SSD(LSSD) 변형은 단일 노드 배포의 경우 Cloud Volumes ONTAP 9.18.1 이상에서, 단일 AZ의 HA 배포의 경우 Cloud Volumes ONTAP 9.19.1 이상에서 지원됩니다. 이러한 배포 환경에서 C3 시리즈 VM의 로컬 SSD(LSSD) 변형을 선택하면 Flash Cache가 기본적으로 활성화됩니다. 대상 변형이 Flash Cache를 지원하더라도 Cloud Volumes ONTAP 배포 환경에서는 C3 LSSD VM 변형 간에 전환할 수 없습니다.
 
 VM 변형과 각 변형에서 지원하는 LSSD 개수를 알아보려면 다음 표를 참조하십시오.
 
@@ -340,47 +366,49 @@ VM 변형과 각 변형에서 지원하는 LSSD 개수를 알아보려면 다음
 |===
 
 
+[[maximum-system-capacity-based-on-vm-type]]
 == VM 유형에 따른 최대 시스템 용량
 
-[cols="3*"]
+[cols="4*"]
 |===
-| VM 유형 | 지원되는 최대 데이터 디스크 | 최대 용량(TiB) 
+| VM 유형 | 단일 노드 배포에서 지원되는 최대 데이터 디스크 수 | 단일 AZ HA 배포에서 지원되는 최대 데이터 디스크 수 | 최대 용량(TiB) 
 
 
-| n2(모든 변형) | 124 | 257 
+| c3-standard-4 | 12 | 해당 없음 | 256 
 
 
-| c3-standard-4 | 12 | 256 
+| c3-standard-8 | 12 | 11 | 256 
 
 
-| c3-standard-8 | 12 | 256 
+| c3-standard-22 | 28 | 27 | 256 
 
 
-| c3-standard-22 | 28 | 256 
+| c3-standard-44 | 28 | 27 | 512 
 
 
-| c3-standard-44 | 28 | 512 
+| c3-standard-88 | 28 | 27 | 512 
 
 
-| c3-standard-88 | 28 | 512 
+| c3-standard-4-lssd | 12 | 해당 없음 | 256 
 
 
-| c3-standard-4-lssd | 12 | 256 
+| c3-standard-8-lssd | 12 | 해당 없음 | 256 
 
 
-| c3-standard-8-lssd | 12 | 256 
+| c3-standard-22-lssd | 28 | 27 | 256 
 
 
-| c3-standard-22-lssd | 28 | 256 
+| c3-standard-44-lssd | 28 | 27 | 512 
 
 
-| c3-standard-44-lssd | 28 | 512 
+| c3-standard-88-lssd | 28 | 27 | 512 
 
 
-| c3-standard-88-lssd | 28 | 512 
+| n2(모든 변형) | 124 | 124 | 257 
 |===
 
 
+[[supported-disk-sizes]]
 == 지원되는 디스크 크기입니다
 
 Google Cloud에서는 aggregate에 동일한 유형과 크기의 디스크를 최대 6개까지 포함할 수 있습니다. 지원되는 디스크 크기는 다음과 같습니다.
@@ -397,6 +425,7 @@ Google Cloud에서는 aggregate에 동일한 유형과 크기의 디스크를 �
 
 
 
+[[supported-regions]]
 == 지원 지역
 
 Google Cloud 지역 지원은 을 참조하십시오 https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes 글로벌 지역"^].

@@ -18,6 +18,7 @@ Cloud Volumes ONTAP는 안정적인 운영을 제공하기 위해 스토리지 �
 
 
 
+[[maximum-system-capacity-by-license]]
 == 라이센스별 최대 시스템 용량
 
 Cloud Volumes ONTAP 시스템의 최대 시스템 용량은 라이센스에 따라 결정됩니다. 최대 시스템 용량에는 디스크 기반 스토리지와 데이터 계층화에 사용되는 오브젝트 스토리지가 포함됩니다.
@@ -26,6 +27,7 @@ NetApp 시스템 용량 제한을 초과하는 것을 지원하지 않습니다.
 
 일부 구성에서는 디스크 제한만으로 용량 제한에 도달하지 못합니다. 용량 제한에 도달할 수 있습니다 https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-data-tiering.html["비활성 데이터를 오브젝트 스토리지로 계층화"^]. 자세한 내용은 아래의 디스크 제한을 참조하십시오.
 
+[[cap-license-gcp]]
 .용량 기반 라이선스에 대한 용량 제한
 용량 기반 라이선싱을 통해 각 Cloud Volumes ONTAP 시스템은 개체 스토리지에 대한 계층화를 지원합니다.  전체 계층형 용량은 클라우드 제공자의 버킷 한도까지 확장될 수 있습니다.  라이센스에는 용량 제한이 부과되지 않지만 다음을 따라야 합니다. https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["FabricPool 모범 사례"^] 계층화를 구성하고 관리할 때 최적의 성능, 안정성 및 비용 효율성을 보장합니다. 를 참조하세요  https://cloud.google.com/storage/docs/buckets["Google Cloud 문서"^] 자세한 내용은.
 
@@ -59,6 +61,7 @@ NetApp 시스템 용량 제한을 초과하는 것을 지원하지 않습니다.
 
 
 
+[[aggregate-limits]]
 == 애그리게이트 제한
 
 Cloud Volumes ONTAP는 Google Cloud Platform 디스크를 _aggregate_로 그룹화합니다. Aggregate는 볼륨에 스토리지를 제공합니다.
@@ -92,6 +95,7 @@ Cloud Volumes ONTAP는 Google Cloud Platform 디스크를 _aggregate_로 그룹�
 
 
 
+[[disk-and-tiering-limits]]
 == 디스크 및 계층화 제한
 
 아래 표에는 디스크 단독으로, 디스크 및 콜드 데이터를 오브젝트 스토리지로 계층화하는 경우 최대 시스템 용량이 나와 있습니다. 디스크 제한은 사용자 데이터가 포함된 디스크에만 적용됩니다. 제한에는 부팅 디스크, 루트 디스크 또는 NVRAM이 포함되지 않습니다.
@@ -120,6 +124,7 @@ Cloud Volumes ONTAP는 Google Cloud Platform 디스크를 _aggregate_로 그룹�
 
 
 
+[[storage-vm-limits]]
 == 스토리지 VM 제한
 
 일부 구성을 사용하면 Cloud Volumes ONTAP용 SVM(스토리지 VM)을 추가로 생성할 수 있습니다.
@@ -164,6 +169,7 @@ DR(재해 복구)에 대해 구성하는 스토리지 VM에는 추가 라이센�
 
 
 
+[[logical-storage-limits]]
 == 논리적 스토리지 제한입니다
 
 [cols="22,22,56"]
@@ -206,6 +212,7 @@ DR(재해 복구)에 대해 구성하는 스토리지 VM에는 추가 라이센�
 
 
 
+[[iscsi-storage-limits]]
 == iSCSI 스토리지 제한입니다
 
 [cols="3*"]
@@ -247,6 +254,7 @@ DR(재해 복구)에 대해 구성하는 스토리지 VM에는 추가 라이센�
 |===
 
 
+[[cloud-volumes-ontap-ha-pairs-do-not-support-immediate-storage-giveback]]
 == Cloud Volumes ONTAP HA 쌍은 즉각적인 스토리지 반환을 지원하지 않습니다
 
 노드가 재부팅된 후 파트너는 스토리지를 반환하기 전에 데이터를 동기화해야 합니다. 데이터를 재동기화하는 데 걸리는 시간은 노드가 다운된 동안 클라이언트가 쓴 데이터의 양과 반환 시간 동안 데이터 쓰기 속도에 따라 달라집니다.
