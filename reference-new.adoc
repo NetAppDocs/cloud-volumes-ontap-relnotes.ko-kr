@@ -16,7 +16,7 @@ summary: Cloud Volumes ONTAP 9.19.1에는 새로운 기능 향상이 포함되�
 [role="lead"]
 이제 Cloud Volumes ONTAP 9.19.1을 배포 및 업그레이드할 수 있습니다. NetApp Console에서 이번 릴리스의 기본 버전과 배포 및 업그레이드에 사용 가능한 최신 패치 버전을 확인할 수 있습니다.
 
-최신 버전의 NetApp Console에 도입된 Cloud Volumes ONTAP 기능에 대해 알아보려면 새로운 기능 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP"^]을 참조하십시오.
+Cloud Volumes ONTAP 기능, 지원되는 구성, 제한 사항 등에 대한 자세한 내용은 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/index.html["Cloud Volumes ONTAP 설명서"^]을 참조하십시오.
 
 
 

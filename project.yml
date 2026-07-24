@@ -62,38 +62,6 @@ sidebar:
     url: "/index.html"
   - title: 새로운 소식
     url: "/reference-new.html"
-  - title: 라이센스 개요
-    url: "/concept-licensing.html"
-  - title: 지원되는 구성
-    entries:
-    - title: 설치하고
-      url: "/reference-configs-aws.html"
-    - title: Azure를 지원합니다
-      url: "/reference-configs-azure.html"
-    - title: Google 클라우드
-      url: "/reference-configs-gcp.html"
-  - title: 보관 제한
-    entries:
-    - title: 설치하고
-      url: "/reference-limits-aws.html"
-    - title: Azure를 지원합니다
-      url: "/reference-limits-azure.html"
-    - title: Google 클라우드
-      url: "/reference-limits-gcp.html"
-  - title: 알려진 문제
-    url: "/reference-issues.html"
-  - title: 알려진 제한 사항
-    entries:
-    - title: 일반적인 제한 사항
-      url: "/reference-limitations.html"
-    - title: AWS의 제한
-      url: "/reference-limitations-aws.html"
-    - title: Azure의 제한
-      url: "/reference-limitations-azure.html"
-    - title: Google Cloud의 제한 사항
-      url: "/reference-limitations-gcp.html"
-  - title: 클라우드 공급자 통합
-    url: "/reference-provider-integrations.html"
   - title: 법적 고지
     url: "/legal-notices.html"
 product-family:
