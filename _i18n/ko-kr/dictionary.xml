@@ -63,16 +63,15 @@
   <block id="777aa7f6fc6d119be846af0333b88f27" category="list-text">단일 노드 시스템 업그레이드는 최대 25분 동안 시스템을 오프라인 상태로 전환하며, 이 시간 동안 I/O가 중단됩니다.</block>
   <block id="b0f94eabc09f0c220518c1307ae04061" category="summary">Cloud Volumes ONTAP 9.19.1에는 새로운 기능 향상이 포함되어 있습니다.</block>
   <block id="75772205d115792b7e022b200e4e6a95" category="doc">Cloud Volumes ONTAP 9.19.1의 새로운 기능</block>
-  <block id="98236d20e4670591965cd4dfd21922a9" category="paragraph">이제 Cloud Volumes ONTAP 9.19.1을 배포 및 업그레이드할 수 있습니다. NetApp Console에서 이번 릴리스의 기본 버전과 배포 및 업그레이드에 사용 가능한 최신 패치 버전을 확인할 수 있습니다.</block>
   <block id="047a301669757aed8837c50560f7106c" category="sidebar">본 릴리스 노트는 Cloud Volumes ONTAP 9.19.1의 새로운 기능, 제한 사항 및 알려진 문제에 대해 설명합니다.</block>
   <block id="acfc3dd2bf5b3c0cdaff3742dc4e677d" category="sidebar">Cloud Volumes ONTAP 9.19.1 릴리스 노트</block>
   <block id="baa4551a28b9b9b693078dff3d23a9c8" category="sidebar">Cloud Volumes ONTAP 9.19.1 릴리스 노트</block>
   <block id="1a523ba4ece9125275b92ebb41e3cf23" category="inline-link">Cloud Volumes ONTAP 설명서</block>
-  <block id="beecc6122c1c255f72dcdc6b55547dd4" category="paragraph">Cloud Volumes ONTAP 기능, 지원되는 구성, 제한 사항 등에 대한 자세한 내용은<block ref="ea5552b8f9c3766b3dbd6170754013e4" category="inline-link-rx"></block>을 참조하십시오.</block>
-  <block id="e5db128c051c458ffd6845d0676ec51e" category="section-title">9.19.1 (2026년 8월 10일)</block>
-  <block id="11a01aa0f08b855e4b36226d278e2f8b" category="paragraph">Cloud Volumes ONTAP 9.19.1 정식 출시(GA) 버전이 Amazon Web Services(AWS) 및 Google Cloud에서만 배포 및 업그레이드 가능합니다. Microsoft Azure(Azure)에서는 이 버전을 배포 및 업그레이드할 수 없습니다.</block>
   <block id="779179d87fedb0f1d19bc08238c479a7" category="paragraph"><block ref="675aaf3b5e84a93fbce00d949a5f961a" category="inline-link-rx"></block>.</block>
-  <block id="1ba2a5867ae8351321f6970817584236" category="paragraph">AWS 및 Google Cloud에서 Cloud Volumes ONTAP 9.18.1에서 9.19.1로 업그레이드할 수 있습니다. 콘솔에서 업그레이드 대상 Cloud Volumes ONTAP 시스템을 이 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
-  <block id="2962b8222cacec8cb18f5c8cdf1f04eb" category="admonition">Azure에서는 9.19.1 버전이 해당 클라우드 공급자에서 배포 및 업그레이드가 불가능하므로 업그레이드하라는 메시지가 표시되지 않습니다.</block>
   <block id="6b9b9e55102bb13f1ca535f28c0d3a98" category="doc">Cloud Volumes ONTAP에 대한 법적 고지</block>
+  <block id="6f82beee1a412af19544afdfeffbfe31" category="paragraph">이제 Cloud Volumes ONTAP 9.19.1을 배포 및 업그레이드할 수 있습니다. NetApp Console에서 이 릴리스의 기본 버전과 배포 및 업그레이드에 사용 가능한 최신 패치 버전을 확인할 수 있습니다.</block>
+  <block id="0aaa2e001314b768511bce26fe0c1776" category="paragraph">Cloud Volumes ONTAP 기능, 지원되는 구성, 제한 사항 등에 대한 자세한 내용은<block ref="6e7acef710daada33b416be137136a2e" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="00305f14a5070c1c507692101e1b5f2a" category="section-title">9.19.1 GA</block>
+  <block id="5feeec301b3ad963361e2c7b26b8036f" category="paragraph">Cloud Volumes ONTAP 9.19.1 정식 출시(GA) 버전을 이제 Amazon Web Services(AWS), Microsoft Azure(Azure) 및 Google Cloud에서 배포 및 업그레이드할 수 있습니다.</block>
+  <block id="83b5c85b7b7c82ae7b0883b1a1e83be7" category="paragraph">AWS, Azure 및 Google Cloud에서 Cloud Volumes ONTAP 9.18.1을 9.19.1로 업그레이드할 수 있습니다. Console에서 업그레이드 대상 Cloud Volumes ONTAP 시스템을 이 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
 </blocks>
