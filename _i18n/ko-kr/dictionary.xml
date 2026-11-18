@@ -74,4 +74,8 @@
   <block id="00305f14a5070c1c507692101e1b5f2a" category="section-title">9.19.1 GA</block>
   <block id="5feeec301b3ad963361e2c7b26b8036f" category="paragraph">Cloud Volumes ONTAP 9.19.1 정식 출시(GA) 버전을 이제 Amazon Web Services(AWS), Microsoft Azure(Azure) 및 Google Cloud에서 배포 및 업그레이드할 수 있습니다.</block>
   <block id="83b5c85b7b7c82ae7b0883b1a1e83be7" category="paragraph">AWS, Azure 및 Google Cloud에서 Cloud Volumes ONTAP 9.18.1을 9.19.1로 업그레이드할 수 있습니다. Console에서 업그레이드 대상 Cloud Volumes ONTAP 시스템을 이 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
+  <block id="5bd6b67c0bead7d1ad29ad6605d95760" category="section-title">9.19.1 P4 (2026년 11월 12일)</block>
+  <block id="9c7c756aa868d5acfe5a496bcd456ab0" category="paragraph">Cloud Volumes ONTAP 9.19.1 P4 패치를 이제 Amazon Web Services(AWS), Microsoft Azure(Azure) 및 Google Cloud에서 배포 및 업그레이드할 수 있습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
+  <block id="cae74b75cb879fa6011c4bc1e9acafed" category="inline-link-macro">P4 패치에서 수정된 버그 목록을 확인하십시오</block>
+  <block id="35eeb65b2fbaa6fc7ec444d614c24f86" category="paragraph"><block ref="85e449d1926faed28bcf6240023bd25a" category="inline-link-macro-rx"></block>(NetApp Support Site 로그인 필요).</block>
 </blocks>
