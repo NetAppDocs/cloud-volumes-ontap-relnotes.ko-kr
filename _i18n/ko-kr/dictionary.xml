@@ -78,4 +78,9 @@
   <block id="9c7c756aa868d5acfe5a496bcd456ab0" category="paragraph">Cloud Volumes ONTAP 9.19.1 P4 패치를 이제 Amazon Web Services(AWS), Microsoft Azure(Azure) 및 Google Cloud에서 배포 및 업그레이드할 수 있습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
   <block id="cae74b75cb879fa6011c4bc1e9acafed" category="inline-link-macro">P4 패치에서 수정된 버그 목록을 확인하십시오</block>
   <block id="35eeb65b2fbaa6fc7ec444d614c24f86" category="paragraph"><block ref="85e449d1926faed28bcf6240023bd25a" category="inline-link-macro-rx"></block>(NetApp Support Site 로그인 필요).</block>
+  <block id="77bb31cce8ad2c3a902f8732bd373682" category="section-title">9.19.1P3HF1 (2026년 11월 2일)</block>
+  <block id="a71f3529987dbc4cc7a3afcedf486478" category="paragraph">이제 모든 클라우드 제공업체의 Cloud Volumes ONTAP에서 9.19.1P3HF1 패치를 사용할 수 있습니다. 이 패치는 9.19.1용 ONTAP 핫픽스와 호환됩니다.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAP 시스템의 경우 Console에서 이 핫픽스로 업그레이드하라는 메시지가 표시될 수 있습니다. 하지만 이 핫픽스는 Console 에이전트 버전이 4.12.0 이상인 경우에만 지원됩니다. Console 에이전트 버전이 4.12.0 이전인 경우 해당 메시지를 무시하십시오.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 에이전트 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
